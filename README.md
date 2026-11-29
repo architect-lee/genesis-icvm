@@ -1,25 +1,17 @@
-<Identity>
-
-> Identity: 260920.2253.T03_GenesisIP_A+GitHub.README.md
-
-</Identity>
-
-
-[GENESIS_HUD] STATUS: Active | DENSITY: 100% (Optimal) | TRACK: GitHub-OpenStandard (Phase-B) | ASSET: G1-README
-
-
 # Genesis ICVM: In-Context Virtual Machine OS for Deterministic LLM Orchestration
 
 [![License: Defensive Dual](https://img.shields.io/badge/License-Defensive_Dual-blue.svg)](LICENSE)
+[![DOI: Two-Plane Control Plane v1.0](https://zenodo.org/badge/DOI/10.5281/zenodo.24642109.svg)](https://doi.org/10.5281/zenodo.24642109)
 [![DOI: Attention Dynamics v1.0](https://zenodo.org/badge/DOI/10.5281/zenodo.23351868.svg)](https://doi.org/10.5281/zenodo.23351868)
 [![DOI: ICVM v2.0](https://zenodo.org/badge/DOI/10.5281/zenodo.22959347.svg)](https://doi.org/10.5281/zenodo.22959347)
 [![DOI: ICVM v1.0](https://zenodo.org/badge/DOI/10.5281/zenodo.22864944.svg)](https://doi.org/10.5281/zenodo.22864944)
+[![Patent: Two-Plane](https://img.shields.io/badge/Patent-Pending_10--2026--0244295-darkgreen.svg)](https://www.kipo.go.kr)
 [![Patent: Pending](https://img.shields.io/badge/Patent-Pending_10--2026--0195821-red.svg)](https://www.kipo.go.kr)
 [![Patent: Priority](https://img.shields.io/badge/Priority-10--2026--0179765-darkred.svg)](https://www.kipo.go.kr)
 [![Showcase: IsletArchive](https://img.shields.io/badge/Showcase-isletarchive.pe.kr-purple.svg)](https://isletarchive.pe.kr)
-[![Dual-Chassis: v1.0](https://img.shields.io/badge/Dual_Chassis-v1.0_Collimated-success.svg)](quickstart_attention_dynamics.py)
+[![Dual-Chassis: v1.0](https://img.shields.io/badge/Dual_Chassis-v1.0_Collimated-success.svg)](attention-dynamics/quickstart_attention_dynamics.py)
 [![Python: 3.9+](https://img.shields.io/badge/Python-3.9+-brightgreen.svg)](https://www.python.org/)
-[![Zero Dependencies](https://img.shields.io/badge/Dependencies-0-success.svg)](quickstart_icvm.py)
+[![Zero Dependencies](https://img.shields.io/badge/Dependencies-0-success.svg)](in-context-vm/quickstart_icvm.py)
 
 
 ---
@@ -37,6 +29,7 @@ Genesis ICVM eliminates stochastic drift by treating the self-attention subspace
 |:---|:---|:---|:---|
 | 📁 **[`in-context-vm/`](in-context-vm/)** | **In-Context Virtual Machine: Thermodynamic Entropy Bounds and Deterministic State Orchestration in Transformer-Based Autonomous Agents**<br>*(KR Patent Pending: `10-2026-0179765`, WIPO DAS: `4FB1`)* | [`quickstart_icvm.py`](in-context-vm/quickstart_icvm.py)<br>[`quickstart_fsd_rally.py`](in-context-vm/quickstart_fsd_rally.py) | `v1.0` (`10.5281/zenodo.22864944`)<br>`v2.0` (`10.5281/zenodo.22959347`) |
 | 📁 **[`attention-dynamics/`](attention-dynamics/)** | **Deterministic Quantum Mechanics of Transformer In-Context Attention: Wavefunction Dirac-Delta Collapse via Optical-Mechanical Dual-Chassis**<br>*(KR Patent Pending: `10-2026-0195821`, WIPO DAS: `497C`;<br>국문 특허명: `인-컨텍스트 어텐션 파동함수 디락-델타 수축 및 광학-기계 이중 섀시 기반 대형 언어 모델의 결정론적 제어 시스템 및 방법`)* | [`quickstart_attention_dynamics.py`](attention-dynamics/quickstart_attention_dynamics.py) | **`v1.0`** (`10.5281/zenodo.23351868`) |
+| 📁 **[`two-plane-control/`](two-plane-control/)** | **A Closed Self-Verifying Two-Plane Control Plane for Long-Horizon LLM Agents: Zero-Tool-Call Persistence, Sawtooth Recovery, and Pre-Execution AST Guarding**<br>*(KR Patent Pending: `10-2026-0244295`, WIPO DAS: `E5B1`)* | [`run_demo.py`](two-plane-control/run_demo.py)<br>[`genesis_shadow_scribe.py`](two-plane-control/genesis_shadow_scribe.py)<br>[`genesis_ctx_hud.py`](two-plane-control/genesis_ctx_hud.py)<br>[`genesis_immutable_guard.py`](two-plane-control/genesis_immutable_guard.py) | **`v1.0.0`** (`10.5281/zenodo.24642109`) |
 
 
 ---
@@ -136,6 +129,12 @@ python attention-dynamics/quickstart_attention_dynamics.py
 ```
 *Executes 5/5 cleanroom verification of Softmax Denominator Partitioning ($\kappa_{\text{core}} + \kappa_{\text{dyn}}$), $P=2$ Alternating Grounding (50.0% core token reduction), Wavefunction Dirac-Delta Collapse ($\psi \to \delta(x - x_0)$), and POSIX `os.stat()` Monotonic Delta Interlocks (`v1.0`, DOI: `10.5281/zenodo.23351868`).*
 
+### Folder 3: `two-plane-control/` — A Closed Self-Verifying Two-Plane Control Plane (`v1.0.0`)
+```bash
+python3 two-plane-control/run_demo.py
+```
+*Executes 6/6 zero-dependency clean-room verification in `<15 ms`: 3-link zero-tool-call Stop-hook transcript compilation, 4-color CTX/DENSITY HUD with compaction cliff detection, sub-ms Sawtooth two-tier recovery, `<5 ms` in-memory AST syntax & symbol-retention guarding, scope fencing, and cross-platform OS immutability (`v1.0.0`, DOI: `10.5281/zenodo.24642109`, KR Patent Pending `10-2026-0244295`).*
+
 
 ---
 
@@ -156,11 +155,21 @@ genesis-icvm/
 │   ├── quickstart_icvm.py                           # Foundational ICVM reference engine (v1.0)
 │   └── quickstart_fsd_rally.py                      # FSD Neural Rally autonomous harness (v2.0)
 │
-└── attention-dynamics/                              # [Research Topic 2] Deterministic Quantum Mechanics of Attention (KR 10-2026-0195821)
-    ├── README.md                                    # Dedicated documentation for Attention Dynamics & Dual-Chassis (v1.0)
-    ├── SPEC.md                                      # Formal specification of Softmax Partitioning & Dirac-Delta Collapse (v1.0)
-    ├── CITATION.cff                                 # Dedicated citation metadata (DOI: 10.5281/zenodo.23351868, v1.0.0)
-    └── quickstart_attention_dynamics.py             # Optical-Mechanical Dual-Chassis cleanroom suite (v1.0)
+├── attention-dynamics/                              # [Research Topic 2] Deterministic Quantum Mechanics of Attention (KR 10-2026-0195821)
+│   ├── README.md                                    # Dedicated documentation for Attention Dynamics & Dual-Chassis (v1.0)
+│   ├── SPEC.md                                      # Formal specification of Softmax Partitioning & Dirac-Delta Collapse (v1.0)
+│   ├── CITATION.cff                                 # Dedicated citation metadata (DOI: 10.5281/zenodo.23351868, v1.0.0)
+│   └── quickstart_attention_dynamics.py             # Optical-Mechanical Dual-Chassis cleanroom suite (v1.0)
+│
+└── two-plane-control/                               # [Research Topic 3] Closed Self-Verifying Two-Plane Control Plane (KR 10-2026-0244295)
+    ├── README.md                                    # Dedicated documentation & 10-second verification guide (v1.0.0)
+    ├── SPEC.md                                      # Wire specification for Hook Bus, D1/D2 contract & 4-Root AST DRC
+    ├── CITATION.cff                                 # Dedicated citation metadata (DOI: 10.5281/zenodo.24642109, v1.0.0)
+    ├── hooks_quickstart.json                        # Copy-paste hook configuration for Claude Code / Antigravity
+    ├── genesis_shadow_scribe.py                     # 3-link zero-tool-call Stop-hook compiler & Sawtooth recovery
+    ├── genesis_ctx_hud.py                           # 4-color CTX/DENSITY HUD & compaction cliff detector
+    ├── genesis_immutable_guard.py                   # <5 ms in-memory AST guard, scope fence & cross-platform OS lock
+    └── run_demo.py                                  # 6/6 zero-dependency end-to-end verification suite
 ```
 
 
@@ -186,7 +195,7 @@ genesis-icvm/
 
 This software is released under the **Genesis Defensive Dual License (GDDL-1.0)**:
 - **Academic, Educational, and Non-Commercial Research**: Freely licensed under the terms of the **Apache License, Version 2.0**.
-- **Commercial Deployment & Proprietary Closed-Source Exploitation**: The underlying architecture, softmax attention collimation methods, wavefunction Dirac-delta collapse protocols, and optical-mechanical hardware interlock mechanisms are protected by **Republic of Korea Patent Application No. 10-2026-0195821 (Filed Oct 13, 2026, WIPO DAS Access Code: 497C; claiming domestic priority to Republic of Korea Patent Application No. 10-2026-0179765, Filed Sept 20, 2026, WIPO DAS Access Code: 4FB1)**. Commercial deployment requires an explicit commercial license agreement.
+- **Commercial Deployment & Proprietary Closed-Source Exploitation**: The underlying architectures, Two-Plane OS control-plane hooks, sawtooth compaction recovery, pre-execution AST guarding, softmax attention collimation, and hardware interlock mechanisms are protected by **Republic of Korea Patent Application Nos. 10-2026-0244295 (Filed Nov 29, 2026, WIPO DAS: E5B1), 10-2026-0195821 (Filed Oct 13, 2026, WIPO DAS: 497C), and 10-2026-0179765 (Filed Sept 20, 2026, WIPO DAS: 4FB1)**. Commercial deployment requires an explicit commercial license agreement.
 - **Anti-Monopoly Patent Clawback**: Any party asserting patent infringement claims or attempting to counter-patent the ICVM architecture automatically forfeits all rights granted under this license.
 
 See [LICENSE](LICENSE) for full legal text.
@@ -198,6 +207,17 @@ See [LICENSE](LICENSE) for full legal text.
 ## 9. Academic Citation
 
 ```bibtex
+@misc{lee2026twoplane,
+  author    = {Dong-wook Lee},
+  title     = {A Closed Self-Verifying Two-Plane Control Plane for Long-Horizon LLM Agents: Zero-Tool-Call Persistence, Sawtooth Recovery, and Pre-Execution AST Guarding},
+  publisher = {Zenodo},
+  year      = {2026},
+  month     = nov,
+  doi       = {10.5281/zenodo.24642109},
+  url       = {https://doi.org/10.5281/zenodo.24642109},
+  note      = {Version 1.0.0 (Concept DOI: 10.5281/zenodo.24642108); Patent Pending, Republic of Korea Application No. 10-2026-0244295 (WIPO DAS: E5B1)}
+}
+
 @misc{lee2026attentiondynamics,
   author    = {Dong-wook Lee},
   title     = {Deterministic Quantum Mechanics of Transformer In-Context Attention: Wavefunction Dirac-Delta Collapse via Optical-Mechanical Dual-Chassis},
@@ -229,23 +249,3 @@ See [LICENSE](LICENSE) for full legal text.
 - **Official Interactive Verification Showcase**: [`https://isletarchive.pe.kr`](https://isletarchive.pe.kr)
 - **Official Correspondence**: [`architect.lee.sovereign@gmail.com`](mailto:architect.lee.sovereign@gmail.com)
 - **Technical Inquiries & Issues**: Please use [GitHub Issues](https://github.com/architect-lee/genesis-icvm/issues) or [Discussions](https://github.com/architect-lee/genesis-icvm/discussions) for architectural feedback, vulnerability reports, and reproduction inquiries.
-
-
----
-
-
-<MK_METADATA_FORMAT>
-
-[M/K Metadata]
-- M (12 Viewpoints): M1(Technical.Architecture), M2(Strategic.Alignment), M3(Workflow.Process), M5(Compliance.Governance), M6(Security.Sovereignty), M7(Asset.Value), M8(Attention.Cognition), M9(Data.Integrity), M10(Philosophy.Sovereignty), M11(Efficiency.Automation)
-- K (Keywords): #GenesisICVM #GitHubREADME #G1_Asset #PureTitleMatching #OpticalMechanicalDualChassis #SoftmaxPartitioning #DiracDeltaCollapse #HostTelemetryCrossAudit #PatentPending_10_2026_0195821 #DOI_10_5281_zenodo_23351868 #IsletArchiveShowcase #v1_0
-
-</MK_METADATA_FORMAT>
-
-
-<AUDITOR_CRITIQUE>
-- 성역 검증: Identity Container, [GENESIS_HUD], 본문 10대 핵심 장, MK Metadata 및 AUDITOR_CRITIQUE 완전 구비 완료.
-- 사양 충족: G1 README.md 순수 원본 논문·특허 제목 1:1 매칭 및 v1.0 버전 정렬 완결. 제2호 특허(10-2026-0195821, DAS 497C) 공식 국문·영문 명칭, Zenodo DOI(10.5281/zenodo.23351868, v1.0), 호스트 클라우드(TPU/Borg) 텔레메트리 교차 감사 조항, 공식 인터랙티브 쇼케이스(https://isletarchive.pe.kr) 완비.
-- 헌법 준수: 조약 2(300행 미시 셔딩: 245행 수준으로 < 300L 완벽 준수), 조약 6(독점 암호 인가 하 패치), 조약 16(replace_file_content 핀포인트 패치) 100% 엄수.
-- 종결성: 모든 한국어 문장이 격식을 갖추어 마침표 온점으로 정합 종결 완료되었습니다.
-</AUDITOR_CRITIQUE>

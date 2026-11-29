@@ -1,0 +1,28 @@
+{
+  "_comment": "Two-Plane Control Plane Hook Quickstart (Claude Code / Antigravity / Generic OS Hook Runners). Patent Pending: KR 10-2026-0244295 | DOI: 10.5281/zenodo.24642109.",
+  "hooks": {
+    "PreInvocation": [
+      {
+        "description": "Compute 4-color CTX/DENSITY HUD and detect -40k compaction cliffs.",
+        "command": "python3 two-plane-control/genesis_ctx_hud.py --jsonl \"$TRANSCRIPT_JSONL\" --log session_log.md"
+      },
+      {
+        "description": "On compaction recovery, emit sub-ms Sawtooth 2-tier spine + last-2-turns payload.",
+        "command": "python3 two-plane-control/genesis_shadow_scribe.py --mode recover --log session_log.md --tail-turns 2"
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "write_file|edit_file|Write|Edit",
+        "description": "Sub-5 ms in-memory AST syntax, symbol retention, shrinkage, and scope fence guard (exit 2 blocks write).",
+        "command": "python3 two-plane-control/genesis_immutable_guard.py --mode check-patch --target \"$TARGET_FILE\" --candidate \"$CANDIDATE_FILE\""
+      }
+    ],
+    "Stop": [
+      {
+        "description": "Zero-tool-call out-of-band JSONL tail compiler -> append-only session_log.md + session_index.md.",
+        "command": "python3 two-plane-control/genesis_shadow_scribe.py --mode stop --jsonl \"$TRANSCRIPT_JSONL\" --log session_log.md --index session_index.md"
+      }
+    ]
+  }
+}

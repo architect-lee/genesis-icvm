@@ -1,9 +1,3 @@
-# <Identity>
-# 
-# > Identity: 260920.2235.T08_GenesisIP_A+GitHub.Citation.cff
-# 
-# </Identity>
-
 cff-version: 1.2.0
 message: "If you utilize the In-Context Virtual Machine (ICVM) architecture, theoretical formulations, or reference implementations in your research or systems, please cite this work as specified below."
 title: "In-Context Virtual Machine: Thermodynamic Entropy Bounds and Deterministic State Orchestration in Transformer-Based Autonomous Agents"
@@ -22,7 +16,6 @@ abstract: >-
 authors:
   - family-names: "Lee"
     given-names: "Dong-wook"
-    name-particle: ""
     alias: "Architect Lee"
     email: "architect.lee.sovereign@gmail.com"
     affiliation: "Genesis Autonomous Intelligence Research, Seoul, Republic of Korea"
@@ -36,13 +29,22 @@ preferred-citation:
       email: "architect.lee.sovereign@gmail.com"
       affiliation: "Genesis Autonomous Intelligence Research, Seoul, Republic of Korea"
       country: "KR"
-  title: "Deterministic Quantum Mechanics of Transformer In-Context Attention: Wavefunction Dirac-Delta Collapse via Optical-Mechanical Dual-Chassis"
+  title: "A Closed Self-Verifying Two-Plane Control Plane for Long-Horizon LLM Agents: Zero-Tool-Call Persistence, Sawtooth Recovery, and Pre-Execution AST Guarding"
   journal: "Zenodo"
   year: 2026
-  month: 10
-  url: "https://doi.org/10.5281/zenodo.23351868"
-  doi: "10.5281/zenodo.23351868"
+  month: 11
+  url: "https://doi.org/10.5281/zenodo.24642109"
+  doi: "10.5281/zenodo.24642109"
 identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24642109"
+    description: "Zenodo Permanent DOI (A Closed Self-Verifying Two-Plane Control Plane for Long-Horizon LLM Agents, v1.0.0)"
+  - type: doi
+    value: "10.5281/zenodo.24642108"
+    description: "Zenodo Concept DOI (Two-Plane Control Plane, All-Version Anchor)"
+  - type: other
+    value: "10-2026-0244295"
+    description: "Republic of Korea Patent Application Number (Filed Nov 29, 2026, WIPO DAS: E5B1)"
   - type: doi
     value: "10.5281/zenodo.23351868"
     description: "Zenodo Permanent DOI (Deterministic Quantum Mechanics of Transformer In-Context Attention: Wavefunction Dirac-Delta Collapse via Optical-Mechanical Dual-Chassis, v1.0)"
@@ -74,6 +76,8 @@ keywords:
   - "thermodynamic-entropy-bounds"
   - "von-neumann-architecture"
   - "zero-hallucination"
+  - "two-plane-control-plane"
+  - "pre-execution-ast-verification"
   - "patent-pending"
-date-released: "2026-10-14"
+date-released: "2026-11-29"
 version: "1.0.0"

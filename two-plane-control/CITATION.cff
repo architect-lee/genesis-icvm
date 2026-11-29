@@ -1,0 +1,45 @@
+cff-version: 1.2.0
+message: "If you use this reference kit or architecture in research or engineering, please cite the preprint and patent filing below."
+title: "A Closed Self-Verifying Two-Plane Control Plane for Long-Horizon LLM Agents: Zero-Tool-Call Persistence, Sawtooth Recovery, and Pre-Execution AST Guarding"
+version: "1.0.0"
+date-released: "2026-11-29"
+doi: "10.5281/zenodo.24642109"
+url: "https://github.com/architect-lee/genesis-icvm/tree/main/two-plane-control"
+repository-code: "https://github.com/architect-lee/genesis-icvm"
+license: Apache-2.0
+authors:
+  - family-names: "Lee"
+    given-names: "Dong-wook"
+    alias: "Architect Lee"
+    affiliation: "Genesis Autonomous Intelligence Architecture Lab, Seoul, Republic of Korea"
+    email: "architect.lee.sovereign@gmail.com"
+keywords:
+  - "LLM Agent Reliability"
+  - "Two-Plane Control Plane"
+  - "OS Event Hooks"
+  - "Zero-Tool-Call Persistence"
+  - "Context Compaction Recovery"
+  - "Pre-Execution AST Verification"
+  - "Static Netlist DRC"
+  - "Patent Pending 10-2026-0244295"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24642109"
+    description: "Zenodo Preprint v1.0.0 (Compiled PDF + LaTeX Source Bundle)"
+  - type: doi
+    value: "10.5281/zenodo.24642108"
+    description: "Zenodo Concept DOI (All Versions)"
+  - type: other
+    value: "KR 10-2026-0244295 (WIPO DAS: E5B1)"
+    description: "Republic of Korea Patent Application (Filed 2026-11-29)"
+preferred-citation:
+  type: article
+  title: "A Closed Self-Verifying Two-Plane Control Plane for Long-Horizon LLM Agents: Zero-Tool-Call Persistence, Sawtooth Recovery, and Pre-Execution AST Guarding"
+  authors:
+    - family-names: "Lee"
+      given-names: "Dong-wook"
+  year: 2026
+  month: 11
+  doi: "10.5281/zenodo.24642109"
+  publisher:
+    name: "Zenodo"
