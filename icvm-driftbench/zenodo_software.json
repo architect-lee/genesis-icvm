@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "title": "ICVM-DriftBench v1.0: IDE-Agnostic Black-Box Canary Benchmark & Clean-Room Reference Plane B Guard",
+    "upload_type": "software",
+    "version": "1.0.0",
+    "publication_date": "2026-12-26",
+    "language": "eng",
+    "access_right": "open",
+    "license": "apache-2.0",
+    "creators": [
+      {
+        "name": "Lee, Dong-wook",
+        "affiliation": "Genesis Autonomous Intelligence Research, Republic of Korea"
+      }
+    ],
+    "description": "ICVM-DriftBench v1.0 is a zero-dependency, API-free Python standard-library benchmark suite (<=300L black-box grader) and clean-room reference Plane B guard for evaluating long-horizon LLM coding and multi-asset agents across five deterministic failure modes: (F1) Logical Overwrite via non-target AST hash invariance, (F2) Scope Creep via SHA-256 non-target locking, (F3) Global Split-Brain across four linked artifacts, (F4) Post-Compaction Stdlib Lock & XML Structural Fidelity, and (F5) Deep-File (650L/L580) SHA-256 Canary Audit & Pre-Seeded Rejection Non-Recurrence. Requires zero IDE log parsing and runs identically on Claude Code, Cursor, Codex, Antigravity, or any LLM runtime.",
+    "keywords": [
+      "ICVM-DriftBench",
+      "LLM Agent Benchmark",
+      "Two-Plane Control Plane",
+      "Epigenetic Closed-Loop Control",
+      "Deterministic Guardrails",
+      "Black-Box Canary Verification",
+      "Zero-Dependency Python"
+    ],
+    "related_identifiers": [
+      {
+        "relation": "isSupplementTo",
+        "identifier": "10.5281/zenodo.24642109",
+        "scheme": "doi",
+        "resource_type": "publication-preprint"
+      },
+      {
+        "relation": "isSupplementTo",
+        "identifier": "https://github.com/architect-lee/genesis-icvm",
+        "scheme": "url",
+        "resource_type": "software"
+      }
+    ],
+    "notes": "Patent Pending: Republic of Korea Patent Application No. 10-2026-0275069 (Filed Dec 26, 2026; WIPO DAS: 05B7). Companion prior filings: KR 10-2026-0244295 (DAS: E5B1), KR 10-2026-0195821 (DAS: 497C), KR 10-2026-0179765 (DAS: 4FB1). Dual-licensed under GDDL-1.0 (Apache-2.0 for non-commercial research; commercial patent rights reserved)."
+  }
+}

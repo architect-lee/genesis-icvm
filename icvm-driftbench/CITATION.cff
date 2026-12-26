@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use ICVM-DriftBench or the clean-room Plane B guard in benchmarks, papers, or evaluations, please cite this release as below."
+type: software
+title: "ICVM-DriftBench v1.0: IDE-Agnostic Black-Box Canary Benchmark & Reference Plane B Guard for Epigenetic Closed-Loop LLM Control"
+version: "1.0.0"
+date-released: "2026-12-26"
+authors:
+  - family-names: "Lee"
+    given-names: "Dong-wook"
+    alias: "Architect Lee"
+    email: "architect.lee.sovereign@gmail.com"
+    affiliation: "Genesis Autonomous Intelligence Research, Seoul, Republic of Korea"
+    country: "KR"
+repository-code: "https://github.com/architect-lee/genesis-icvm/tree/main/icvm-driftbench"
+url: "https://isletarchive.pe.kr"
+license: "Apache-2.0"
+identifiers:
+  - type: other
+    value: "10-2026-0275069"
+    description: "Republic of Korea Patent Application No. 10-2026-0275069 (Filed Dec 26, 2026, WIPO DAS: 05B7)"
+  - type: other
+    value: "10-2026-0244295"
+    description: "Republic of Korea Patent Application No. 10-2026-0244295 (Filed Nov 29, 2026, WIPO DAS: E5B1)"
+  - type: doi
+    value: "10.5281/zenodo.24642109"
+    description: "Companion Preprint: Closed Self-Verifying Two-Plane Control Plane (v1.0.0)"
+keywords:
+  - "llm-agent-benchmark"
+  - "drift-detection"
+  - "two-plane-control-plane"
+  - "epigenetic-closed-loop-control"
+  - "black-box-canary"
+  - "zero-dependency-python"
+  - "patent-pending"

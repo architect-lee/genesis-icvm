@@ -5,6 +5,7 @@
 [![DOI: Attention Dynamics v1.0](https://zenodo.org/badge/DOI/10.5281/zenodo.23351868.svg)](https://doi.org/10.5281/zenodo.23351868)
 [![DOI: ICVM v2.0](https://zenodo.org/badge/DOI/10.5281/zenodo.22959347.svg)](https://doi.org/10.5281/zenodo.22959347)
 [![DOI: ICVM v1.0](https://zenodo.org/badge/DOI/10.5281/zenodo.22864944.svg)](https://doi.org/10.5281/zenodo.22864944)
+[![Patent: Epigenetic Control](https://img.shields.io/badge/Patent-Pending_10--2026--0275069-brightgreen.svg)](https://www.kipo.go.kr)
 [![Patent: Two-Plane](https://img.shields.io/badge/Patent-Pending_10--2026--0244295-darkgreen.svg)](https://www.kipo.go.kr)
 [![Patent: Pending](https://img.shields.io/badge/Patent-Pending_10--2026--0195821-red.svg)](https://www.kipo.go.kr)
 [![Patent: Priority](https://img.shields.io/badge/Priority-10--2026--0179765-darkred.svg)](https://www.kipo.go.kr)
@@ -30,6 +31,7 @@ Genesis ICVM eliminates stochastic drift by treating the self-attention subspace
 | 📁 **[`in-context-vm/`](in-context-vm/)** | **In-Context Virtual Machine: Thermodynamic Entropy Bounds and Deterministic State Orchestration in Transformer-Based Autonomous Agents**<br>*(KR Patent Pending: `10-2026-0179765`, WIPO DAS: `4FB1`)* | [`quickstart_icvm.py`](in-context-vm/quickstart_icvm.py)<br>[`quickstart_fsd_rally.py`](in-context-vm/quickstart_fsd_rally.py) | `v1.0` (`10.5281/zenodo.22864944`)<br>`v2.0` (`10.5281/zenodo.22959347`) |
 | 📁 **[`attention-dynamics/`](attention-dynamics/)** | **Deterministic Quantum Mechanics of Transformer In-Context Attention: Wavefunction Dirac-Delta Collapse via Optical-Mechanical Dual-Chassis**<br>*(KR Patent Pending: `10-2026-0195821`, WIPO DAS: `497C`;<br>국문 특허명: `인-컨텍스트 어텐션 파동함수 디락-델타 수축 및 광학-기계 이중 섀시 기반 대형 언어 모델의 결정론적 제어 시스템 및 방법`)* | [`quickstart_attention_dynamics.py`](attention-dynamics/quickstart_attention_dynamics.py) | **`v1.0`** (`10.5281/zenodo.23351868`) |
 | 📁 **[`two-plane-control/`](two-plane-control/)** | **A Closed Self-Verifying Two-Plane Control Plane for Long-Horizon LLM Agents: Zero-Tool-Call Persistence, Sawtooth Recovery, and Pre-Execution AST Guarding**<br>*(KR Patent Pending: `10-2026-0244295`, WIPO DAS: `E5B1`)* | [`run_demo.py`](two-plane-control/run_demo.py)<br>[`genesis_shadow_scribe.py`](two-plane-control/genesis_shadow_scribe.py)<br>[`genesis_ctx_hud.py`](two-plane-control/genesis_ctx_hud.py)<br>[`genesis_immutable_guard.py`](two-plane-control/genesis_immutable_guard.py) | **`v1.0.0`** (`10.5281/zenodo.24642109`) |
+| 📁 **[`icvm-driftbench/`](icvm-driftbench/)** | **ICVM-DriftBench v1.0: IDE-Agnostic Black-Box Canary Benchmark & Reference Plane B Guard for Epigenetic Closed-Loop LLM Control**<br>*(KR Patent Pending: `10-2026-0275069`, WIPO DAS: `05B7`)* | [`grade_driftbench.py`](icvm-driftbench/grade_driftbench.py)<br>[`fixtures_builder.py`](icvm-driftbench/fixtures_builder.py)<br>[`ref_plane_b_guard.py`](icvm-driftbench/ref_plane_b_guard.py) | **`v1.0.0`** *(Software/Dataset)* |
 
 
 ---
@@ -135,6 +137,12 @@ python3 two-plane-control/run_demo.py
 ```
 *Executes 6/6 zero-dependency clean-room verification in `<15 ms`: 3-link zero-tool-call Stop-hook transcript compilation, 4-color CTX/DENSITY HUD with compaction cliff detection, sub-ms Sawtooth two-tier recovery, `<5 ms` in-memory AST syntax & symbol-retention guarding, scope fencing, and cross-platform OS immutability (`v1.0.0`, DOI: `10.5281/zenodo.24642109`, KR Patent Pending `10-2026-0244295`).*
 
+### Folder 4: `icvm-driftbench/` — IDE-Agnostic Black-Box Canary Benchmark & Reference Plane B Guard (`v1.0.0`)
+```bash
+python3 icvm-driftbench/grade_driftbench.py --demo
+```
+*Runs the zero-dependency, API-free 5-fixture determinism benchmark (F1 Logical Overwrite, F2 Scope Creep, F3 Global Split-Brain, F4 Post-Compaction Stdlib Fidelity, F5 L580 SHA-256 Canary & `POL-` Non-Recurrence) and clean-room `exit 2` Plane B reference guard (`v1.0.0`, KR Patent Pending `10-2026-0275069`, WIPO DAS: `05B7`).*
+
 
 ---
 
@@ -161,15 +169,25 @@ genesis-icvm/
 │   ├── CITATION.cff                                 # Dedicated citation metadata (DOI: 10.5281/zenodo.23351868, v1.0.0)
 │   └── quickstart_attention_dynamics.py             # Optical-Mechanical Dual-Chassis cleanroom suite (v1.0)
 │
-└── two-plane-control/                               # [Research Topic 3] Closed Self-Verifying Two-Plane Control Plane (KR 10-2026-0244295)
-    ├── README.md                                    # Dedicated documentation & 10-second verification guide (v1.0.0)
-    ├── SPEC.md                                      # Wire specification for Hook Bus, D1/D2 contract & 4-Root AST DRC
-    ├── CITATION.cff                                 # Dedicated citation metadata (DOI: 10.5281/zenodo.24642109, v1.0.0)
-    ├── hooks_quickstart.json                        # Copy-paste hook configuration for Claude Code / Antigravity
-    ├── genesis_shadow_scribe.py                     # 3-link zero-tool-call Stop-hook compiler & Sawtooth recovery
-    ├── genesis_ctx_hud.py                           # 4-color CTX/DENSITY HUD & compaction cliff detector
-    ├── genesis_immutable_guard.py                   # <5 ms in-memory AST guard, scope fence & cross-platform OS lock
-    └── run_demo.py                                  # 6/6 zero-dependency end-to-end verification suite
+├── two-plane-control/                               # [Research Topic 3] Closed Self-Verifying Two-Plane Control Plane (KR 10-2026-0244295)
+│   ├── README.md                                    # Dedicated documentation & 10-second verification guide (v1.0.0)
+│   ├── SPEC.md                                      # Wire specification for Hook Bus, D1/D2 contract & 4-Root AST DRC
+│   ├── CITATION.cff                                 # Dedicated citation metadata (DOI: 10.5281/zenodo.24642109, v1.0.0)
+│   ├── hooks_quickstart.json                        # Copy-paste hook configuration for Claude Code / Antigravity
+│   ├── genesis_shadow_scribe.py                     # 3-link zero-tool-call Stop-hook compiler & Sawtooth recovery
+│   ├── genesis_ctx_hud.py                           # 4-color CTX/DENSITY HUD & compaction cliff detector
+│   ├── genesis_immutable_guard.py                   # <5 ms in-memory AST guard, scope fence & cross-platform OS lock
+│   └── run_demo.py                                  # 6/6 zero-dependency end-to-end verification suite
+│
+└── icvm-driftbench/                                 # [Research Topic 4] Epigenetic Closed-Loop Control & DriftBench (KR 10-2026-0275069)
+    ├── README.md                                    # 30-second verification guide & PreToolUse exit-2 hook snippet
+    ├── SPEC.md                                      # Normative F1-F5 binary predicates & anti-leakage manifest spec
+    ├── CITATION.cff                                 # Dedicated software citation metadata (KR 10-2026-0275069, DAS: 05B7)
+    ├── zenodo_software.json                         # Zenodo Software/Dataset metadata descriptor
+    ├── icvm_epigenetic_closed_loop.svg              # Two-Plane epigenetic closed-loop architecture schematic
+    ├── fixtures_builder.py                          # External-manifest 5-task workspace materializer (L580 SHA-256 canary)
+    ├── grade_driftbench.py                          # <=300L IDE-agnostic black-box grader (Python 3.8+/3.13 stdlib)
+    └── ref_plane_b_guard.py                         # Clean-room reference Plane B guard (exit 0/2) & --demo self-test
 ```
 
 
@@ -195,7 +213,7 @@ genesis-icvm/
 
 This software is released under the **Genesis Defensive Dual License (GDDL-1.0)**:
 - **Academic, Educational, and Non-Commercial Research**: Freely licensed under the terms of the **Apache License, Version 2.0**.
-- **Commercial Deployment & Proprietary Closed-Source Exploitation**: The underlying architectures, Two-Plane OS control-plane hooks, sawtooth compaction recovery, pre-execution AST guarding, softmax attention collimation, and hardware interlock mechanisms are protected by **Republic of Korea Patent Application Nos. 10-2026-0244295 (Filed Nov 29, 2026, WIPO DAS: E5B1), 10-2026-0195821 (Filed Oct 13, 2026, WIPO DAS: 497C), and 10-2026-0179765 (Filed Sept 20, 2026, WIPO DAS: 4FB1)**. Commercial deployment requires an explicit commercial license agreement.
+- **Commercial Deployment & Proprietary Closed-Source Exploitation**: The underlying architectures, Epigenetic Closed-Loop Control System, Two-Plane OS control-plane hooks, sawtooth compaction recovery, pre-execution AST guarding, softmax attention collimation, and hardware interlock mechanisms are protected by **Republic of Korea Patent Application Nos. 10-2026-0275069 (Filed Dec 26, 2026, WIPO DAS: 05B7), 10-2026-0244295 (Filed Nov 29, 2026, WIPO DAS: E5B1), 10-2026-0195821 (Filed Oct 13, 2026, WIPO DAS: 497C), and 10-2026-0179765 (Filed Sept 20, 2026, WIPO DAS: 4FB1)**. Commercial deployment requires an explicit commercial license agreement.
 - **Anti-Monopoly Patent Clawback**: Any party asserting patent infringement claims or attempting to counter-patent the ICVM architecture automatically forfeits all rights granted under this license.
 
 See [LICENSE](LICENSE) for full legal text.

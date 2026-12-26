@@ -36,6 +36,9 @@ preferred-citation:
   url: "https://doi.org/10.5281/zenodo.24642109"
   doi: "10.5281/zenodo.24642109"
 identifiers:
+  - type: other
+    value: "10-2026-0275069"
+    description: "Republic of Korea Patent Application Number (Epigenetic Closed-Loop Control & ICVM-DriftBench, Filed Dec 26, 2026, WIPO DAS: 05B7)"
   - type: doi
     value: "10.5281/zenodo.24642109"
     description: "Zenodo Permanent DOI (A Closed Self-Verifying Two-Plane Control Plane for Long-Horizon LLM Agents, v1.0.0)"
@@ -78,6 +81,8 @@ keywords:
   - "zero-hallucination"
   - "two-plane-control-plane"
   - "pre-execution-ast-verification"
+  - "epigenetic-closed-loop-control"
+  - "icvm-driftbench"
   - "patent-pending"
-date-released: "2026-11-29"
+date-released: "2026-12-26"
 version: "1.0.0"
