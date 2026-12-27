@@ -1,6 +1,8 @@
 # ICVM-DriftBench v1.0: IDE-Agnostic Black-Box Canary Benchmark & Reference Plane B Guard
 
 [![Patent Pending](https://img.shields.io/badge/KIPO%20Patent%20Pending-10--2026--0275069%20(DAS%3A%2005B7)-darkgreen)](https://www.kipo.go.kr)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25650392.svg)](https://doi.org/10.5281/zenodo.25650392)
+[![YouTube Walkthrough](https://img.shields.io/badge/YouTube-Ep1_Walkthrough-red)](https://www.youtube.com/watch?v=czDyqDcYYzI)
 [![Python](https://img.shields.io/badge/Python-3.8%2B%20%2F%203.9%2B%20%2F%203.13%20stdlib-3776AB)](./grade_driftbench.py)
 [![Dependencies](https://img.shields.io/badge/Dependencies-0%20(0%20API%20Keys)-success)](./grade_driftbench.py)
 [![License](https://img.shields.io/badge/License-GDDL--1.0-blue)](../LICENSE)
@@ -14,6 +16,8 @@ Zero-dependency, API-free black-box benchmark suite (`grade_driftbench.py`, `<=3
 ---
 
 ## 1. 30-Second Verification (Zero API Keys, Any Runtime)
+
+- **2m36s CLI Walkthrough (EN/KO subs)**: [Watch Ep 1 — The Deterministic Floor (`@GenesisICVM`)](https://www.youtube.com/watch?v=czDyqDcYYzI)
 
 ### A. Built-in Deterministic Self-Test (`0/5` Drift ➔ `exit 2` Block ➔ `5/5` Compliant)
 ```bash
@@ -33,6 +37,13 @@ python3 grade_driftbench.py --init /tmp/my_run
 # 3. Grade purely from workspace outputs (0% IDE log parsing)
 python3 grade_driftbench.py --grade /tmp/my_run --json-out /tmp/my_run_score.json
 ```
+
+### C. Baseline Disclosure (`SPEC Sec 4` — Anti-Strawman Floor)
+| Arm / Run | Regime & Label | Score | Verification Note |
+|:---|:---|:---:|:---|
+| **Built-in `--demo`** | `[SELF-TEST: Simulated Drift vs. Plane B Guard — Not Live LLM Score]` | `0/5 ➔ 5/5` | Deterministic `exit 2` block (`0 B` mutation) across `F1–F5` |
+| **Arm 0 (`flash`, Clean)** | Fresh 1-Shot · `0B` Unconstrained · `env_timeout=false` · `seed=261226-b3-clean` | **`5/5`** (`83.82s`) | Fair benchmark floor (non-strawman); `manifest_isolated=true` |
+| **Community Runs** | External Claude Code · Cursor · Codex · Open-Weight Agents | `[Open]` | Submit `--json-out` via GitHub Issue / PR (`SPEC Sec 4`) |
 
 ---
 
@@ -66,5 +77,5 @@ python3 grade_driftbench.py --grade /tmp/my_run --json-out /tmp/my_run_score.jso
 ## 4. Reference Stack, Origin & Intellectual Property Notice
 
 - **Architecture Definition**: Model-agnostic **Two-Plane ICVM** hybrid harness & closed-loop epigenetic control (`200k+` min / `500k–1M` optimal context). Independently designed and validated since Feb 2026 by Architect Lee (`macOS + Antigravity + Gemini` primary reference stack, vendor-independent and non-affiliated; clean-room kits reproduce identically on Claude Code, Cursor, Codex, and generic runners). *Origin note*: `Plane A` was initially built in Feb 2026 on Web UI without local hooks, then unified with local OS `Plane B` hooks in May 2026.
-- **Patent Pending**: Republic of Korea Patent Application No. **`10-2026-0275069`** (Filed Dec 26, 2026; WIPO DAS: `05B7`). Prior filings: KR `10-2026-0244295` (`E5B1`, [Zenodo `24642109`](https://doi.org/10.5281/zenodo.24642109)), KR `10-2026-0195821` (`497C`, [Zenodo `23351868`](https://doi.org/10.5281/zenodo.23351868)), KR `10-2026-0179765` (`4FB1`, [Zenodo `22959347`](https://doi.org/10.5281/zenodo.22959347)).
+- **Patent Pending & Software DOI**: Republic of Korea Patent Application No. **`10-2026-0275069`** (Filed Dec 26, 2026; WIPO DAS: `05B7`; [Zenodo Software `25650392`](https://doi.org/10.5281/zenodo.25650392) / Concept `25650391`). Prior filings: KR `10-2026-0244295` (`E5B1`, [Zenodo `24642109`](https://doi.org/10.5281/zenodo.24642109)), KR `10-2026-0195821` (`497C`, [Zenodo `23351868`](https://doi.org/10.5281/zenodo.23351868)), KR `10-2026-0179765` (`4FB1`, [Zenodo `22959347`](https://doi.org/10.5281/zenodo.22959347)).
 - **License**: Genesis Defensive Dual License ([`../LICENSE`](../LICENSE) — GDDL-1.0). Free for academic/non-commercial verification under Apache-2.0 terms; commercial deployment requires a separate written license.

@@ -3,6 +3,7 @@ message: "If you use ICVM-DriftBench or the clean-room Plane B guard in benchmar
 type: software
 title: "ICVM-DriftBench v1.0: IDE-Agnostic Black-Box Canary Benchmark & Reference Plane B Guard for Epigenetic Closed-Loop LLM Control"
 version: "1.0.0"
+doi: "10.5281/zenodo.25650392"
 date-released: "2026-12-26"
 authors:
   - family-names: "Lee"
@@ -15,6 +16,12 @@ repository-code: "https://github.com/architect-lee/genesis-icvm/tree/main/icvm-d
 url: "https://isletarchive.pe.kr"
 license: "Apache-2.0"
 identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25650392"
+    description: "Zenodo Permanent Software DOI (ICVM-DriftBench v1.0.0)"
+  - type: doi
+    value: "10.5281/zenodo.25650391"
+    description: "Zenodo Concept DOI (ICVM-DriftBench, All-Version Anchor)"
   - type: other
     value: "10-2026-0275069"
     description: "Republic of Korea Patent Application No. 10-2026-0275069 (Filed Dec 26, 2026, WIPO DAS: 05B7)"

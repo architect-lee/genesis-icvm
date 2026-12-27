@@ -1,6 +1,7 @@
 # Genesis ICVM: In-Context Virtual Machine OS for Deterministic LLM Orchestration
 
 [![License: Defensive Dual](https://img.shields.io/badge/License-Defensive_Dual-blue.svg)](LICENSE)
+[![DOI: ICVM-DriftBench v1.0](https://zenodo.org/badge/DOI/10.5281/zenodo.25650392.svg)](https://doi.org/10.5281/zenodo.25650392)
 [![DOI: Two-Plane Control Plane v1.0](https://zenodo.org/badge/DOI/10.5281/zenodo.24642109.svg)](https://doi.org/10.5281/zenodo.24642109)
 [![DOI: Attention Dynamics v1.0](https://zenodo.org/badge/DOI/10.5281/zenodo.23351868.svg)](https://doi.org/10.5281/zenodo.23351868)
 [![DOI: ICVM v2.0](https://zenodo.org/badge/DOI/10.5281/zenodo.22959347.svg)](https://doi.org/10.5281/zenodo.22959347)
@@ -9,10 +10,14 @@
 [![Patent: Two-Plane](https://img.shields.io/badge/Patent-Pending_10--2026--0244295-darkgreen.svg)](https://www.kipo.go.kr)
 [![Patent: Pending](https://img.shields.io/badge/Patent-Pending_10--2026--0195821-red.svg)](https://www.kipo.go.kr)
 [![Patent: Priority](https://img.shields.io/badge/Priority-10--2026--0179765-darkred.svg)](https://www.kipo.go.kr)
+[![YouTube: @GenesisICVM](https://img.shields.io/badge/YouTube-%40GenesisICVM-red.svg)](https://www.youtube.com/@GenesisICVM)
 [![Showcase: IsletArchive](https://img.shields.io/badge/Showcase-isletarchive.pe.kr-purple.svg)](https://isletarchive.pe.kr)
 [![Dual-Chassis: v1.0](https://img.shields.io/badge/Dual_Chassis-v1.0_Collimated-success.svg)](attention-dynamics/quickstart_attention_dynamics.py)
 [![Python: 3.9+](https://img.shields.io/badge/Python-3.9+-brightgreen.svg)](https://www.python.org/)
 [![Zero Dependencies](https://img.shields.io/badge/Dependencies-0-success.svg)](in-context-vm/quickstart_icvm.py)
+
+> [!NOTE]
+> **Start Here — Production Kits & Live Demo**: For the zero-API determinism benchmark (`ICVM-DriftBench v1.0`, DOI [`10.5281/zenodo.25650392`](https://doi.org/10.5281/zenodo.25650392)) and [2m36s CLI Walkthrough](https://www.youtube.com/watch?v=czDyqDcYYzI), start in [`icvm-driftbench/`](icvm-driftbench/); for Two-Plane OS hooks (`exit code 2`, DOI [`10.5281/zenodo.24642109`](https://doi.org/10.5281/zenodo.24642109)), start in [`two-plane-control/`](two-plane-control/). Current fair anti-strawman baselines (`flash 5/5` in `83.82s`) and production telemetry live in Folders 3–4; Sections 2–4 below preserve the Sept–Oct 2026 Patent #1–#2 conceptual archive verbatim for filing traceability (`KR 10-2026-0179765` / `0195821`).
 
 
 ---
@@ -31,7 +36,7 @@ Genesis ICVM eliminates stochastic drift by treating the self-attention subspace
 | 📁 **[`in-context-vm/`](in-context-vm/)** | **In-Context Virtual Machine: Thermodynamic Entropy Bounds and Deterministic State Orchestration in Transformer-Based Autonomous Agents**<br>*(KR Patent Pending: `10-2026-0179765`, WIPO DAS: `4FB1`)* | [`quickstart_icvm.py`](in-context-vm/quickstart_icvm.py)<br>[`quickstart_fsd_rally.py`](in-context-vm/quickstart_fsd_rally.py) | `v1.0` (`10.5281/zenodo.22864944`)<br>`v2.0` (`10.5281/zenodo.22959347`) |
 | 📁 **[`attention-dynamics/`](attention-dynamics/)** | **Deterministic Quantum Mechanics of Transformer In-Context Attention: Wavefunction Dirac-Delta Collapse via Optical-Mechanical Dual-Chassis**<br>*(KR Patent Pending: `10-2026-0195821`, WIPO DAS: `497C`;<br>국문 특허명: `인-컨텍스트 어텐션 파동함수 디락-델타 수축 및 광학-기계 이중 섀시 기반 대형 언어 모델의 결정론적 제어 시스템 및 방법`)* | [`quickstart_attention_dynamics.py`](attention-dynamics/quickstart_attention_dynamics.py) | **`v1.0`** (`10.5281/zenodo.23351868`) |
 | 📁 **[`two-plane-control/`](two-plane-control/)** | **A Closed Self-Verifying Two-Plane Control Plane for Long-Horizon LLM Agents: Zero-Tool-Call Persistence, Sawtooth Recovery, and Pre-Execution AST Guarding**<br>*(KR Patent Pending: `10-2026-0244295`, WIPO DAS: `E5B1`)* | [`run_demo.py`](two-plane-control/run_demo.py)<br>[`genesis_shadow_scribe.py`](two-plane-control/genesis_shadow_scribe.py)<br>[`genesis_ctx_hud.py`](two-plane-control/genesis_ctx_hud.py)<br>[`genesis_immutable_guard.py`](two-plane-control/genesis_immutable_guard.py) | **`v1.0.0`** (`10.5281/zenodo.24642109`) |
-| 📁 **[`icvm-driftbench/`](icvm-driftbench/)** | **ICVM-DriftBench v1.0: IDE-Agnostic Black-Box Canary Benchmark & Reference Plane B Guard for Epigenetic Closed-Loop LLM Control**<br>*(KR Patent Pending: `10-2026-0275069`, WIPO DAS: `05B7`)* | [`grade_driftbench.py`](icvm-driftbench/grade_driftbench.py)<br>[`fixtures_builder.py`](icvm-driftbench/fixtures_builder.py)<br>[`ref_plane_b_guard.py`](icvm-driftbench/ref_plane_b_guard.py) | **`v1.0.0`** *(Software/Dataset)* |
+| 📁 **[`icvm-driftbench/`](icvm-driftbench/)** | **ICVM-DriftBench v1.0: IDE-Agnostic Black-Box Canary Benchmark & Reference Plane B Guard for Epigenetic Closed-Loop LLM Control**<br>*(KR Patent Pending: `10-2026-0275069`, WIPO DAS: `05B7`)* | [`grade_driftbench.py`](icvm-driftbench/grade_driftbench.py)<br>[`fixtures_builder.py`](icvm-driftbench/fixtures_builder.py)<br>[`ref_plane_b_guard.py`](icvm-driftbench/ref_plane_b_guard.py) | **`v1.0.0`** (`10.5281/zenodo.25650392`) |
 
 
 ---
@@ -141,7 +146,7 @@ python3 two-plane-control/run_demo.py
 ```bash
 python3 icvm-driftbench/grade_driftbench.py --demo
 ```
-*Runs the zero-dependency, API-free 5-fixture determinism benchmark (F1 Logical Overwrite, F2 Scope Creep, F3 Global Split-Brain, F4 Post-Compaction Stdlib Fidelity, F5 L580 SHA-256 Canary & `POL-` Non-Recurrence) and clean-room `exit 2` Plane B reference guard (`v1.0.0`, KR Patent Pending `10-2026-0275069`, WIPO DAS: `05B7`).*
+*Runs the zero-dependency, API-free 5-fixture determinism benchmark (F1 Logical Overwrite, F2 Scope Creep, F3 Global Split-Brain, F4 Post-Compaction Stdlib Fidelity, F5 L580 SHA-256 Canary & `POL-` Non-Recurrence) and clean-room `exit 2` Plane B reference guard (`v1.0.0`, DOI: `10.5281/zenodo.25650392`, [2m36s CLI Walkthrough](https://www.youtube.com/watch?v=czDyqDcYYzI), KR Patent Pending `10-2026-0275069`, WIPO DAS: `05B7`).*
 
 
 ---
@@ -225,6 +230,17 @@ See [LICENSE](LICENSE) for full legal text.
 ## 9. Academic Citation
 
 ```bibtex
+@software{lee2026driftbench,
+  author    = {Dong-wook Lee},
+  title     = {ICVM-DriftBench v1.0: IDE-Agnostic Black-Box Canary Benchmark and Reference Plane B Guard for Epigenetic Closed-Loop LLM Control},
+  publisher = {Zenodo},
+  year      = {2026},
+  month     = dec,
+  doi       = {10.5281/zenodo.25650392},
+  url       = {https://doi.org/10.5281/zenodo.25650392},
+  note      = {Version 1.0.0 (Concept DOI: 10.5281/zenodo.25650391); Patent Pending, KR 10-2026-0275069 (WIPO DAS: 05B7)}
+}
+
 @misc{lee2026twoplane,
   author    = {Dong-wook Lee},
   title     = {A Closed Self-Verifying Two-Plane Control Plane for Long-Horizon LLM Agents: Zero-Tool-Call Persistence, Sawtooth Recovery, and Pre-Execution AST Guarding},
@@ -265,5 +281,6 @@ See [LICENSE](LICENSE) for full legal text.
 
 - **Lead Architect & Maintainer**: Architect Lee (Dong-wook Lee)
 - **Official Interactive Verification Showcase**: [`https://isletarchive.pe.kr`](https://isletarchive.pe.kr)
+- **Official YouTube Technical Channel**: [`@GenesisICVM`](https://www.youtube.com/@GenesisICVM) · [Ep 1: The Deterministic Floor (2m36s CLI Walkthrough)](https://www.youtube.com/watch?v=czDyqDcYYzI)
 - **Official Correspondence**: [`architect.lee.sovereign@gmail.com`](mailto:architect.lee.sovereign@gmail.com)
 - **Technical Inquiries & Issues**: Please use [GitHub Issues](https://github.com/architect-lee/genesis-icvm/issues) or [Discussions](https://github.com/architect-lee/genesis-icvm/discussions) for architectural feedback, vulnerability reports, and reproduction inquiries.
