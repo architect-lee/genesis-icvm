@@ -7,8 +7,8 @@
 # </Identity>
 
 """
-Genesis IsletArchive 24/365 Traffic Telemetry Collector (v1.0)
-- Target 1: Zenodo Records 22959347 (ICVM) & 23351868 (Attention Dynamics)
+Genesis IsletArchive 24/365 Traffic Telemetry Collector (v1.2)
+- Target 1: Zenodo Records 22959347 (ICVM), 23351868 (Attention Dynamics), 24642109 (Two-Plane Control), & 25650392 (ICVM-DriftBench)
 - Target 2: GitHub Traffic API for 'architect-lee/genesis-icvm'
 - Target 3: Cloud Firestore 'traffic_snapshots' Collection (Spark 100% Free Plan)
 - Design: Zero External Dependencies (Standard Library + Built-in SSL)
@@ -27,12 +27,14 @@ import subprocess
 import tempfile
 from typing import Dict, Any, Optional, Tuple
 
-DEFAULT_KEY_PATH = os.environ.get("FIREBASE_SERVICE_ACCOUNT_KEY_PATH", "/Users/sprout/.gemini/antigravity/isletarchive-service-account.json")
+DEFAULT_KEY_PATH = os.environ.get("FIREBASE_SERVICE_ACCOUNT_KEY_PATH", "")
 DEFAULT_GH_PAT = os.environ.get("GH_PAT", "")
 FIRESTORE_PROJECT_ID = "isletarchive"
 ZENODO_RECORDS = {
     "22959347": "Genesis In-Context Virtual Machine (ICVM)",
-    "23351868": "Deterministic Quantum Mechanics of Transformer In-Context Attention"
+    "23351868": "Deterministic Quantum Mechanics of Transformer In-Context Attention",
+    "24642109": "A Closed Self-Verifying Two-Plane Control Plane for Long-Horizon LLM Agents",
+    "25650392": "ICVM-DriftBench v1.0: IDE-Agnostic Black-Box Canary Benchmark & Reference Plane B Guard",
 }
 GITHUB_REPO = "architect-lee/genesis-icvm"
 
@@ -282,7 +284,7 @@ def collect_traffic_snapshot(key_path: str = DEFAULT_KEY_PATH, pat: str = DEFAUL
     snapshot = {
         "collected_at": iso_timestamp,
         "doc_id": doc_id,
-        "collector_version": "v1.1_enriched",
+        "collector_version": "v1.2_4zenodo",
         "zenodo": zenodo_results,
         "github": github_results,
         "summary": summary
@@ -310,23 +312,23 @@ if __name__ == "__main__":
     key = os.environ.get("FIREBASE_SERVICE_ACCOUNT_KEY_PATH", DEFAULT_KEY_PATH)
     pat = os.environ.get("GH_PAT", DEFAULT_GH_PAT)
     if not pat:
-        _local_pat = os.path.expanduser("~/.gemini/antigravity/github_pat.txt")
-        if os.path.exists(_local_pat):
+        _local_pat = os.environ.get("GH_PAT_FILE", "")
+        if _local_pat and os.path.exists(_local_pat):
             with open(_local_pat, "r", encoding="utf-8") as _f:
                 pat = _f.read().strip()
     dry = "--dry-run" in sys.argv
     res = collect_traffic_snapshot(key_path=key, pat=pat, dry_run=dry)
     s = res["summary"]
-    p1 = res["zenodo"]["22959347"]
-    p2 = res["zenodo"]["23351868"]
+    z = res["zenodo"]
+    _fmt = lambda field: ", ".join(f"{rid}:{z[rid].get(field, 0)}" for rid in ZENODO_RECORDS)
     print("\n" + "=" * 70)
-    print(" [ISLET_TRAFFIC_COLLECTOR v1.1] Enriched T0 Telemetry Summary")
+    print(" [ISLET_TRAFFIC_COLLECTOR v1.2] Enriched 4-Record Telemetry Summary")
     print("=" * 70)
     print(f" Collected At: {res['collected_at']}")
-    print(f" Zenodo Total Views: {s['total_zenodo_views']} (Paper 1: {p1['views']}, Paper 2: {p2['views']})")
-    print(f" Zenodo Unique Views: {s['total_zenodo_unique_views']} (Paper 1: {p1['unique_views']}, Paper 2: {p2['unique_views']})")
-    print(f" Zenodo Total Downloads: {s['total_zenodo_downloads']} (Paper 1: {p1['downloads']}, Paper 2: {p2['downloads']})")
-    print(f" Zenodo Unique Downloads: {s['total_zenodo_unique_downloads']} (Paper 1: {p1['unique_downloads']}, Paper 2: {p2['unique_downloads']})")
+    print(f" Zenodo Total Views: {s['total_zenodo_views']} ({_fmt('views')})")
+    print(f" Zenodo Unique Views: {s['total_zenodo_unique_views']} ({_fmt('unique_views')})")
+    print(f" Zenodo Total Downloads: {s['total_zenodo_downloads']} ({_fmt('downloads')})")
+    print(f" Zenodo Unique Downloads: {s['total_zenodo_unique_downloads']} ({_fmt('unique_downloads')})")
     print(f" GitHub Views (14d): {s['github_views_14d']} (Uniques: {s['github_uniques_14d']})")
     print(f" GitHub Clones (14d): {s['github_clones_14d']} (Unique Cloners: {s['github_unique_cloners_14d']})")
     print(f" GitHub Stars / Forks / Subs: {s['github_stars']} / {s['github_forks']} / {s['github_subscribers']}")
